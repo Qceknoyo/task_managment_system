@@ -18,7 +18,7 @@ body {
     color: var(--text-color);
 }
 
-/* Навигация */
+/* навигация */
 nav {
     background: linear-gradient(90deg, var(--primary-color), #1a252f);
     display: flex;
@@ -41,7 +41,7 @@ nav {
             transform: scale(1.05);
         }
 
-/* Контент */
+/* контент */
 .content {
     padding: 40px 20px;
     max-width: 1000px;
@@ -62,7 +62,7 @@ footer {
     font-size: 14px;
 }
 
-/* Адаптивность */
+/* адаптивность */
 @media (max-width: 600px) {
     nav {
         flex-direction: column;

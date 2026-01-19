@@ -17,7 +17,7 @@
     <SuppressCollectPythonCloudServiceFiles>true</SuppressCollectPythonCloudServiceFiles>
     <Name>task_managment_system</Name>
     <RootNamespace>task_managment_system</RootNamespace>
-    <InterpreterId>MSBuild|venv|$(MSBuildProjectFullPath)</InterpreterId>
+    <InterpreterId>MSBuild|venv2|$(MSBuildProjectFullPath)</InterpreterId>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
     <DebugSymbols>true</DebugSymbols>
@@ -29,18 +29,14 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="runserver.py" />
+    <Compile Include="task_managment_system\config.example.py" />
+    <Compile Include="task_managment_system\config.py" />
     <Compile Include="task_managment_system\__init__.py" />
     <Compile Include="task_managment_system\views.py" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="task_managment_system\" />
-    <Folder Include="task_managment_system\profile_photo\" />
     <Folder Include="task_managment_system\static\" />
-    <Folder Include="task_managment_system\static\content\" />
-    <Folder Include="task_managment_system\static\fonts\" />
-    <Folder Include="task_managment_system\static\avatars\" />
-    <Folder Include="task_managment_system\static\images\" />
-    <Folder Include="task_managment_system\static\profile_photo\" />
     <Folder Include="task_managment_system\static\uploads\" />
     <Folder Include="task_managment_system\static\scripts\" />
     <Folder Include="task_managment_system\templates\" />
@@ -65,10 +61,10 @@
     <Content Include="task_managment_system\templates\myprojects.html" />
   </ItemGroup>
   <ItemGroup>
-    <Interpreter Include="venv\">
-      <Id>venv</Id>
-      <Version>0.0</Version>
-      <Description>venv (Python 3.12 (64-bit))</Description>
+    <Interpreter Include="venv2\">
+      <Id>venv2</Id>
+      <Version>3.13</Version>
+      <Description>venv2 (Python 3.13 (64-bit))</Description>
       <InterpreterPath>Scripts\python.exe</InterpreterPath>
       <WindowsInterpreterPath>Scripts\pythonw.exe</WindowsInterpreterPath>
       <PathEnvironmentVariable>PYTHONPATH</PathEnvironmentVariable>

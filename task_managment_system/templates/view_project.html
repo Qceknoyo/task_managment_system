@@ -85,7 +85,7 @@
 
     <tr>
         <td>{{ task.id }}</td>
-        <!-- Админ редактирует задачу полностью -->
+        <!-- админ редактирует задачу полностью -->
         <form method="POST" action="{{ url_for('edit_task', project_id=project.id, task_id=task.id) }}">
         <td><input type="text" name="title" value="{{ task.name }}" required></td>
         <td><textarea name="description" required>{{ task.description }}</textarea></td>
@@ -125,12 +125,12 @@
 
 
         {% elif task.assigned_user_id == session['user_id'] and task.assigned_user_id != 'master' and task.assigned_user_id != 'submaster' %}
-        <!-- Воркер предлагает новый статус -->
+        <!-- воркер предлагает новый статус -->
         <form method="POST" action="{{ url_for('edit_task', project_id=project.id, task_id=task.id) }}">
         </form>
 
         {% else %}
-        <!-- Обычный пользователь просто смотрит -->
+        <!-- обычный пользователь просто смотрит -->
         {% endif %}
 
         {% if project.role_name in ['master', 'submaster', 'creator'] %}
@@ -142,7 +142,7 @@
         {% endif %}
     </tr>
 
-    <!-- Комментарии к задаче -->
+    <!-- комиты к задаче -->
     <tr>
         <td colspan="7" style="background-color: #f9f9f9;">
             <strong>Комментарии:</strong>

@@ -134,7 +134,7 @@
             <h1>Мой профиль</h1>
         </header>
 
-        <!-- Сообщения об ошибках/успехе -->
+        <!-- сообщения об ошибках/успехе -->
         {% with messages = get_flashed_messages(with_categories=true) %}
         {% if messages %}
         {% for category, message in messages %}
@@ -180,7 +180,7 @@
                        value="{{ user.phone if user and user.phone else '' }}">
             </div>
 
-            <!-- ... (остальные поля формы) ... -->
+            <!--  остальные поля формы -->
             <div class="form-group">
                 <label for="avatar">Фото профиля</label>
                 <input type="file" id="avatar" name="avatar"

@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\views.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\runserver.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:runserver.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\view_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\view_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\__init__.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\profile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\myprojects.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\myprojects.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\join_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\join_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\homepage.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\homepage.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\edit_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\edit_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\audit.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\audit.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\create_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\create_project.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\base.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:requirements.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\myprofile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{FD4F4560-C36F-4565-87EC-6C5498FF00D0}|task_managment_system.pyproj|solutionrelative:task_managment_system\\templates\\myprofile.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "view_project.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\view_project.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\view_project.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\view_project.html",
+              "RelativeToolTip": "task_managment_system\\templates\\view_project.html",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:10:12.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "edit_project.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\edit_project.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\edit_project.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\edit_project.html",
+              "RelativeToolTip": "task_managment_system\\templates\\edit_project.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:09:28.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "audit.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\audit.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\audit.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\audit.html",
+              "RelativeToolTip": "task_managment_system\\templates\\audit.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:09:26.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "login.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\login.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\login.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\login.html",
+              "RelativeToolTip": "task_managment_system\\templates\\login.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:08:46.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "homepage.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\homepage.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\homepage.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\homepage.html",
+              "RelativeToolTip": "task_managment_system\\templates\\homepage.html",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:08:41.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "create_project.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\create_project.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\create_project.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\create_project.html",
+              "RelativeToolTip": "task_managment_system\\templates\\create_project.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:08:39.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "__init__.py (task_managment_system)",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\__init__.py",
+              "RelativeDocumentMoniker": "task_managment_system\\__init__.py",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\__init__.py",
+              "RelativeToolTip": "task_managment_system\\__init__.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-01-15T23:56:01.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "views.py",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\views.py",
+              "RelativeDocumentMoniker": "task_managment_system\\views.py",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\views.py",
+              "RelativeToolTip": "task_managment_system\\views.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-01-15T23:57:46.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "runserver.py",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\runserver.py",
+              "RelativeDocumentMoniker": "runserver.py",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\runserver.py",
+              "RelativeToolTip": "runserver.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABrAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHfSURBVDhPpZCxaxNhGMZ/9zVJaUuDUlq1FBWLZBFTCXo4BFyU1qGKi4OkIHhkzF/g0KF00M2lR9YUdDDQQVAcJILoQUd1UNRmkhoRm8RL777v7nOoCZd4AcEH3uF5nvd73vd74X\u002BgtTai3LIsHeWDEEJct217a1DvwbIs7bpubFUqFW3b9naxWLwWfSOipAvHcfqqi0KhkMtms3cty1rsaomeG4FpmoMSANVqlXQ6nQMWgacMC4hOBchduEj\u002ByjKjScGh8SS1Wq3nxQZEN3j1eY/Vrfe8rTeQvsf89ARLS1cz5XIZ/uUGXxptQiVRUhJIybudXaZn52a7vbEBpmkyNb/A69YM9W8tDEJOTI2hpI\u002BSkvOZH2f13sNAB\u002B07sV9wHIdH9Unquz9RvoeUPtL3UFISKkky\u002BAT7HwTi6FpsgGma3N9\u002Bg5I\u002BKaFZyU8wOpJChwHnjiuE9wKCXyC/zsQGOI7DeELjtiUPbgky6Wd/HA3KBelC4AIpNfQGl88cQ0mfI5PugRhKkM2DUk0INYwtPI/dAGAlf4rbl06T6DyBVgeCABJzYPhwcm0V8ICNvwJKpVIf37h3IxSyKVAuBMDIYQAMw1jvaxwGrYNl3Xq5o79vat3Y3Nedj4\u002B11je7/m\u002BXOuyzFtDhUgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-01-15T23:53:27.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "join_project.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\join_project.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\join_project.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\join_project.html",
+              "RelativeToolTip": "task_managment_system\\templates\\join_project.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:09:35.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\index.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\index.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\index.html",
+              "RelativeToolTip": "task_managment_system\\templates\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:09:36.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "myprojects.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\myprojects.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\myprojects.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\myprojects.html",
+              "RelativeToolTip": "task_managment_system\\templates\\myprojects.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:09:59.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "profile.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\profile.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\profile.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\profile.html",
+              "RelativeToolTip": "task_managment_system\\templates\\profile.html",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:10:08.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "base.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\base.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\base.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\base.html",
+              "RelativeToolTip": "task_managment_system\\templates\\base.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-19T04:08:33.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "myprofile.html",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\MyProfile.html",
+              "RelativeDocumentMoniker": "task_managment_system\\templates\\MyProfile.html",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\task_managment_system\\templates\\MyProfile.html",
+              "RelativeToolTip": "task_managment_system\\templates\\MyProfile.html",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAuwOYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-01-16T00:30:40.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "requirements.txt",
+              "DocumentMoniker": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\requirements.txt",
+              "RelativeDocumentMoniker": "requirements.txt",
+              "ToolTip": "C:\\Users\\Qceknoyo\\Desktop\\\u0412\u0423\u0417\\4 \u0441\u0435\u043C\u0435\u0441\u0442\u0440\\\u0411\u0414\\task_managment_system\\requirements.txt",
+              "RelativeToolTip": "requirements.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-15T23:53:25.785Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

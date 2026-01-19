@@ -21,7 +21,7 @@ h1 {
 
 label[for="array"] {
     display: block;
-    margin-bottom: 10px; /* Опустить подпись над полем ввода */
+    margin-bottom: 10px; /* опустить подпись над полем ввода */
 }
 
 input[type = "number"] {
@@ -31,7 +31,7 @@ input[type = "number"] {
 input#array {
     width: 97%;
     padding: 10px;
-    margin-bottom: 20px; /* Добавить отступ */
+    margin-bottom: 20px; /* добавить отступ */
     border: 1px solid #ccc;
     border-radius: 4px;
 }
@@ -39,14 +39,14 @@ input#array {
 input#size {
     width: 75%;
     padding: 10px;
-    margin-bottom: 20px; /* Добавить отступ */
+    margin-bottom: 20px; /* добавить отступ */
     border: 1px solid #ccc;
     border-radius: 4px;
 }
 
 .text-center {
     text-align: center;
-    margin-top: 30px; /* Опустить ссылки */
+    margin-top: 30px; /* опустить ссылки */
 }
 
 button {
@@ -85,28 +85,28 @@ h6 {
 }
 
 .button-container {
-    display: flex; /* Arrange buttons horizontally */
-    gap: 20px; /* Space between buttons (adjust as needed) */
-    justify-content: center; /* Center buttons horizontally */
+    display: flex; 
+    gap: 20px; 
+    justify-content: center; 
 }
 
 .buttonenter {
-    display: inline-block; /* Make it a block element, but inline */
-    padding: 10px 20px; /* Adjust padding for size */
-    font-size: 16px; /* Set font size */
-    color: white; /* White text color */
-    background-color: #007bff; /* Blue background color (example) */
-    border: none; /* Remove border */
-    border-radius: 20px; /* Rounded corners */
-    text-decoration: none; /* Remove underline from links */
-    cursor: pointer; /* Change cursor to pointer on hover */
-    transition: background-color 0.3s ease; /* Smooth transition on hover */
-    text-align: center; /* Center the text */
-    min-width: 80px; /* Minimum width to ensure consistent size */
+    display: inline-block; 
+    padding: 10px 20px;
+    font-size: 16px;
+    color: white; 
+    background-color: #007bff;
+    border: none;
+    border-radius: 20px;
+    text-decoration: none;
+    cursor: pointer; 
+    transition: background-color 0.3s ease;
+    text-align: center; 
+    min-width: 80px; 
 }
 
     .buttonenter:hover {
-        background-color: #0056b3; /* Darker blue on hover */
+        background-color: #0056b3; 
     }
 
 toolbar_menu {

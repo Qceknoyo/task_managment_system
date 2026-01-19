@@ -6,14 +6,15 @@ import mysql.connector
 from werkzeug.security import generate_password_hash, check_password_hash
 from werkzeug.utils import secure_filename
 from task_managment_system import app
+from config import DB_HOST, DB_USER, DB_PASSWORD, DB_NAME
 import random
 import string
 
 db_config = {
-    'host': 'localhost',
-    'user': 'root',
-    'password': '@Somebody228',
-    'database': 'task_managment_system'
+    'host': DB_HOST,
+    'user': DB_USER,
+    'password': DB_PASSWORD,
+    'database': DB_NAME
 }
 
 TASK_STATUSES = [
@@ -25,10 +26,10 @@ TASK_STATUSES = [
 ]
 
 
-UPLOAD_FOLDER = 'static/uploads'
+
 ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg', 'gif'}
-os.makedirs(UPLOAD_FOLDER, exist_ok=True)
-app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
+
+
 
 @app.before_request
 def set_current_user():
@@ -64,7 +65,7 @@ def add_task(project_id):
     cursor.execute("SET @current_user_id = %s", (initiator_id,))
 
     try:
-        # Получаем всех участников проекта
+        # получаем всех участников проекта
         cursor.execute("""
             SELECT upr.user_id, users.login AS username, roles.name AS role_name
             FROM userprojectroles upr
@@ -79,13 +80,13 @@ def add_task(project_id):
             title = request.form['title']
             description = request.form['description']
             status = int(request.form['status'])
-            assigned_to = int(request.form['assigned_to'])  # Преобразуем к int
+            assigned_to = int(request.form['assigned_to'])  # преобразуем к int
             creator_user_id = session['user_id']
 
             start_date = request.form.get('start_date') or None
             deadline = request.form.get('deadline') or None
 
-            # Добавление задачи в базу данных
+            # добавление задачи в базу данных
             cursor.execute("""
                 INSERT INTO tasks (project_id, name, description, status, assigned_user_id, created_at, creator_user_id, start_date, deadline)
                 VALUES (%s, %s, %s, %s, %s, NOW(), %s, %s, %s)
@@ -110,7 +111,7 @@ def delete_comment(project_id, task_id, comment_id):
     cursor.execute("SET @current_user_id = %s", (initiator_id,))
 
     try:
-        # Удаляем комментарий
+        # удаляем комментарий
         cursor.execute("DELETE FROM task_comments WHERE id = %s", (comment_id,))
         conn.commit()
     finally:
@@ -140,10 +141,10 @@ def delete_task(project_id, task_id):
 @app.route('/project/<int:project_id>/toggle_task/<int:task_id>', methods=['POST'])
 def toggle_task(project_id, task_id):
     conn = get_db_connection()
-    cursor = conn.cursor(dictionary=True)  # Используем dictionary=True
+    cursor = conn.cursor(dictionary=True)  # используем dictionary=True
     
     try:
-        # Получаем текущий статус
+        # получаем текущий статус
         cursor.execute("SELECT status FROM tasks WHERE id = %s", (task_id,))
         task = cursor.fetchone()
         
@@ -153,7 +154,7 @@ def toggle_task(project_id, task_id):
             
         current_status = task['status']
         
-        # Определяем следующий статус по порядку
+        # определяем следующий статус по порядку
         if current_status not in TASK_STATUSES:
             new_status = TASK_STATUSES[0]  # Если статус неизвестен, ставим первый
         else:
@@ -161,7 +162,7 @@ def toggle_task(project_id, task_id):
             next_index = (current_index + 1) % len(TASK_STATUSES)
             new_status = TASK_STATUSES[next_index]
         
-        # Обновляем статус
+        # обновляем статус
         cursor.execute("UPDATE tasks SET status = %s WHERE id = %s", 
                       (new_status, task_id))
         conn.commit()
@@ -214,7 +215,7 @@ def view_project(project_id):
 
     conn = get_db_connection()
     if conn is None:
-        return "Ошибка базы данных", 500  # Или редирект на страницу ошибки
+        return "Ошибка базы данных", 500  # или редирект на страницу ошибки
 
     cursor = conn.cursor(dictionary=True)
 
@@ -294,7 +295,7 @@ def view_project(project_id):
         
 
 
-        # Получаем проект с ролью пользователя в проекте
+        # получаем проект с ролью пользователя в проекте
         cursor.execute("""
             SELECT p.id, p.name, p.description, p.invite_code, r.name AS role_name
             FROM projects p
@@ -304,7 +305,7 @@ def view_project(project_id):
         """, (project_id, session['user_id']))
         project = cursor.fetchone()  # Убираем projectx, используем project
 
-        # Получаем задачи проекта
+        # получаем задачи проекта
         cursor.execute(f"""
             SELECT 
                 tasks.id, tasks.name, tasks.description, tasks.status,
@@ -320,7 +321,7 @@ def view_project(project_id):
         tasks = cursor.fetchall()
 
 
-         # Получаем участников проекта с ролями
+         # получаем участников проекта с ролями
         cursor.execute("""
             SELECT upr.user_id, users.login AS username, roles.name AS role_name
             FROM userprojectroles upr
@@ -330,19 +331,19 @@ def view_project(project_id):
         """, (project_id,))
         members = cursor.fetchall() 
 
-        # Получаем все доступные роли для назначения
+        # получаем все доступные роли для назначения
         cursor.execute("SELECT id, name FROM roles")
         all_roles = cursor.fetchall()
         
         
 
-        # Проверка прав на редактирование задач
+        # проверка прав на редактирование задач
         for task in tasks:
             task['is_editable'] = False
             if project['role_name'] in ['master', 'submaster', 'creator'] or task['assigned_user_id'] == session['user_id']:
                 task['is_editable'] = True
 
-            # Загружаем комментарии к задаче
+            # загружаем комментарии к задаче
             cursor.execute("""
                 SELECT 
                     tc.id AS comment_id,
@@ -356,7 +357,7 @@ def view_project(project_id):
             """, (task['id'],))
             task['comments'] = cursor.fetchall()
 
-            # Добавляем флаг can_comment
+            # добавляем флаг can_comment
             task['can_comment'] = (
                 project['role_name'] in ['creator', 'master', 'submaster'] or
                 task['assigned_user_id'] == session['user_id']
@@ -392,7 +393,7 @@ def view_project(project_id):
         target_id = log.get('affected_object_id')
         target_user = log.get("affected_user_name") or f"user_id={target_id}"
 
-        # Преобразуем строки JSON в словари
+        # преобразуем строки JSON в словари
         try:
             prev_data = json.loads(log.get('previous_data') or '{}')
         except json.JSONDecodeError:
@@ -402,7 +403,7 @@ def view_project(project_id):
         except json.JSONDecodeError:
             new_data = {}
 
-        # Изменение роли пользователя
+        # изменение роли пользователя
         if object_type == 'user' and event_name == 'user_role_changed':
             old = role_map.get(str(prev_data.get("role_id")), str(prev_data.get("role_id")))
             new = role_map.get(str(new_data.get("role_id")), str(new_data.get("role_id")))
@@ -508,10 +509,10 @@ def base():
 @app.route('/join_project', methods=['GET', 'POST'])
 def join_project():
     if 'user_id' not in session:
-        return redirect(url_for('LogIn'))  # Перенаправляем на логин, если не залогинен
+        return redirect(url_for('LogIn'))  # перенаправляем на логин, если не залогинен
 
     if request.method == 'POST':
-        invite_code = request.form['code']  # Получаем код из формы
+        invite_code = request.form['code']  # получаем код из формы
 
         try:
             conn = get_db_connection()
@@ -520,28 +521,28 @@ def join_project():
             initiator_id = int(session['user_id'])
             cursor.execute("SET @current_user_id = %s", (initiator_id,))
 
-            # Проверка, существует ли проект с таким кодом
+            # проверка, существует ли проект с таким кодом
             cursor.execute("SELECT id FROM projects WHERE invite_code = %s", (invite_code,))
             project = cursor.fetchone()
 
             if project:
                 project_id = project['id']
 
-                # Проверка, не является ли пользователь уже участником проекта
+                # проверка, не является ли пользователь уже участником проекта
                 cursor.execute("""
                     SELECT 1 FROM userprojectroles WHERE user_id = %s AND project_id = %s
                 """, (session['user_id'], project_id))
                 if cursor.fetchone():
                     flash("Вы уже являетесь участником этого проекта.")
                 else:
-                    # Добавление пользователя в проект с ролью "worker"
+                    # добавление пользователя в проект с ролью "worker"
                     cursor.execute("""
                         INSERT INTO userprojectroles (user_id, project_id, role_id)
                         VALUES (%s, %s, (SELECT id FROM roles WHERE name = 'worker'))
                     """, (session['user_id'], project_id))
                     conn.commit()
                     flash("Вы успешно присоединились к проекту.")
-                    return redirect(url_for('myprojects'))  # Редирект после успешного добавления
+                    return redirect(url_for('myprojects'))  # редирект после успешного добавления
 
             else:
                 flash("Проект с таким кодом не найден.")
@@ -576,10 +577,10 @@ def edit_role(project_id):
     try:
         initiator_id = int(session['user_id'])
         cursor.execute("SET @current_user_id = %s", (initiator_id,))
-        # Устанавливаем переменную @current_user_id в рамках того же соединения
+        # устанавливаем переменную @current_user_id в рамках того же соединения
         cursor.execute("SET @current_user_id = %s", (session['user_id'],))
 
-        # Теперь делаем UPDATE — триггер получит @current_user_id
+        # теперь делаем UPDATE — триггер получит @current_user_id
         cursor.execute("""
             UPDATE userprojectroles
             SET role_id = %s
@@ -618,25 +619,25 @@ def create_project():
             
             invite_code = ''.join(random.choices(string.ascii_letters + string.digits, k=8))
 
-            # 1. Создание проекта
+            # 1. создание проекта
             cursor.execute("""
                 INSERT INTO projects (name, description, creator_id, creation_date,invite_code) 
                 VALUES (%s, %s, %s, NOW(),%s)
             """, (name, description, user_id,invite_code))
 
-            # 2. Получение id только что созданного проекта
+            # 2. получение id только что созданного проекта
             cursor.execute("SELECT LAST_INSERT_ID()")
-            project_id = cursor.fetchone()[0]  # fetchone() возвращает кортеж
+            project_id = cursor.fetchone()[0]  # фетчаном возвращаем кортежик
 
-            # 3. Получение id роли 'master' (или замени на свою стартовую роль)
+            # 3. получение id роли 'master' (или замени на свою стартовую роль)
             cursor.execute("SELECT id FROM roles WHERE name = 'master'")
             role_result = cursor.fetchone()
             if role_result:
                 role_id = role_result[0]
             else:
-                role_id = 1  # fallback, если вдруг нет такой роли — подставь свою
+                role_id = 1  # fallback, если вдруг нет такой роли — подставим своб
 
-            # 4. Добавление создателя в userprojectroles
+            # 4. добавление создателя в userprojectroles
             cursor.execute("""
                 INSERT INTO userprojectroles (user_id, project_id, role_id)
                 VALUES (%s, %s, %s)
@@ -664,17 +665,17 @@ def LogIn():
             conn = get_db_connection()
             cursor = conn.cursor(dictionary=True)
             
-            # Ищем пользователя в базе
+            # ищем пользователя в базе
             cursor.execute("SELECT * FROM users WHERE login = %s", (username,))
             user = cursor.fetchone()
             
             if user and check_password_hash(user['password_hash'], password):
-                # Успешный вход
+                # успешный вход
                 session['user_id'] = user['id']  # Сохраняем в сессии
                 session['username'] = user['login']
                 return redirect(url_for('HomePage'))
             else:
-                # Неверные данные
+                # неверные данные
                 error = "Неверный логин или пароль"
                 return render_template('login.html', error=error)
                 
@@ -686,7 +687,7 @@ def LogIn():
                 cursor.close()
                 conn.close()
     
-    # GET-запрос - показать форму
+    # GET-запрос=
     return render_template('login.html')
 
     
@@ -708,7 +709,7 @@ def edit_project(project_id):
 
     try:
         
-        # Получаем проект с ролью пользователя в проекте
+        # получаем проект с ролью пользователя в проекте
         cursor.execute("""
             SELECT p.id, p.name, p.description, p.invite_code, r.name AS role_name
             FROM projects p
@@ -725,7 +726,7 @@ def edit_project(project_id):
         user_id = session['user_id']
         user_role = project['role_name']
 
-        # Загружаем задачи проекта
+        # загружаем задачи проекта
         cursor.execute("""
             SELECT t.*, u1.login AS assigned_user_name, u2.login AS creator_user_name
             FROM tasks t
@@ -736,7 +737,7 @@ def edit_project(project_id):
         tasks = cursor.fetchall()
 
         for task in tasks:
-            # Загружаем комментарии к задаче
+            # загружаем комментарии к задаче
             cursor.execute("""
                 SELECT tc.comment_text, tc.created_at, u.login AS user_name
                 FROM task_comments tc
@@ -746,7 +747,7 @@ def edit_project(project_id):
             """, (task['id'],))
             task['comments'] = cursor.fetchall()
 
-            # Определяем, может ли текущий пользователь комментировать эту задачу
+            # определяем, может ли текущий пользователь комментировать эту задачу
             task['can_comment'] = (
                 user_role in ['master', 'submaster', 'creator'] or
                 task['assigned_user_id'] == user_id
@@ -840,7 +841,7 @@ def confirm_status(project_id, task_id):
     cursor = conn.cursor(dictionary=True)
 
     try:
-        # Получаем роль
+        # получаем роль
         cursor.execute("""
             SELECT r.name AS role_name
             FROM userprojectroles upr
@@ -853,7 +854,7 @@ def confirm_status(project_id, task_id):
             flash('У вас нет прав подтверждать статусы', 'danger')
             return redirect(url_for('view_project', project_id=project_id))
 
-        # Обновляем статус
+        # обновляем статус
         confirmed_status = request.form.get('confirmed_status')
         cursor.execute("""
             UPDATE tasks SET status = %s, proposed_status = NULL
@@ -879,7 +880,7 @@ def project_details(project_id):
     conn = get_db_connection()
     cursor = conn.cursor(dictionary=True)
 
-    # Получаем роль пользователя в проекте
+    # получаем роль пользователя в проекте
     cursor.execute("""
         SELECT r.name AS role_name FROM userprojectroles upr
         JOIN roles r ON upr.role_id = r.id
@@ -888,7 +889,7 @@ def project_details(project_id):
     role_info = cursor.fetchone()
     user_role = role_info['role_name'] if role_info else 'unknown'
 
-    # Загружаем задачи (включаем start_date и deadline явно, если нужно)
+    # загружаем задачи (включаем start_date и deadline явно, если нужно)
     cursor.execute("""
         SELECT 
             t.*, 
@@ -902,7 +903,7 @@ def project_details(project_id):
     tasks = cursor.fetchall()
 
     for task in tasks:
-        # Загружаем комментарии для каждой задачи
+        # загружаем комментарии для каждой задачи
         cursor.execute("""
             SELECT tc.comment_text, tc.created_at, u.login AS user_name
             FROM task_comments tc
@@ -912,13 +913,13 @@ def project_details(project_id):
         """, (task['id'],))
         task['comments'] = cursor.fetchall()
 
-        # Добавляем can_comment для шаблона
+        # добавляем can_comment для шаблона
         task['can_comment'] = (
             user_role in ['master', 'submaster', 'creator'] or
             task['assigned_user_id'] == user_id
         )
 
-    # Получаем проект
+    # получаем проект
     cursor.execute("SELECT * FROM projects WHERE id = %s", (project_id,))
     project = cursor.fetchone()
     project['role_name'] = user_role
@@ -943,7 +944,7 @@ def edit_task(project_id, task_id):
     cursor.execute("SET @current_user_id = %s", (initiator_id,))
 
     try:
-        # Получаем проект и роль пользователя
+        # получаем проект и роль пользователя
         cursor.execute("""
             SELECT p.id, p.name, p.description, p.invite_code, r.name AS role_name
             FROM projects p
@@ -959,7 +960,7 @@ def edit_task(project_id, task_id):
 
         user_role = project['role_name']
 
-        # Получаем задачу
+        # получаем задачу
         cursor.execute("""
             SELECT t.id, t.name, t.description, t.status, t.proposed_status, t.assigned_user_id, t.creator_user_id, t.start_date, t.deadline
             FROM tasks t
@@ -971,7 +972,7 @@ def edit_task(project_id, task_id):
             flash('Задача не найдена', 'danger')
             return redirect(url_for('view_project', project_id=project_id))
 
-        # Проверка прав пользователя
+        # проверка прав пользователя
         is_master = user_role in ['master', 'submaster']
         is_creator = task['creator_user_id'] == session['user_id']
         is_assigned = task['assigned_user_id'] == session['user_id']
@@ -980,11 +981,11 @@ def edit_task(project_id, task_id):
             flash('У вас нет прав на редактирование этой задачи', 'danger')
             return redirect(url_for('view_project', project_id=project_id))
 
-        # Обработка POST-запроса
+        # обработка POST-запроса
         if request.method == 'POST':
             action = request.form.get('action')
 
-            # Подтверждение или отклонение предложенного статуса (только мастер/сабмастер)
+            # подтверждение или отклонение предложенного статуса (только мастер/сабмастер)
             if is_master and task['proposed_status'] and task['proposed_status'] != task['status']:
                 if action == 'approve':
                     cursor.execute("""
@@ -1006,9 +1007,9 @@ def edit_task(project_id, task_id):
                     flash('Предложенный статус отклонён.', 'info')
                     return redirect(url_for('view_project', project_id=project_id))
 
-            # Обработка изменения задачи
+            # обработка изменения задачи
             if is_master or is_creator:
-                # Мастер и создатель могут менять название, описание и статус
+                # мастер и создатель могут менять название, описание и статус
                 title = request.form.get('title')
                 description = request.form.get('description')
                 status = request.form.get('status')
@@ -1020,7 +1021,7 @@ def edit_task(project_id, task_id):
                 """, (title, description, status, task_id))
 
             elif is_assigned:
-                # Назначенный пользователь может предложить статус
+                # назначенный пользователь может предложить статус
                 status = request.form.get('status')
 
                 cursor.execute("""
@@ -1039,7 +1040,7 @@ def edit_task(project_id, task_id):
             flash('Задача успешно обновлена!', 'success')
             return redirect(url_for('view_project', project_id=project_id))
 
-        # Помечаем, можно ли редактировать полностью (для шаблона)
+        # помечаем, можно ли редактировать полностью (для шаблона)
         task['is_editable'] = is_master or is_creator
 
         # Загрузка комментариев
@@ -1054,7 +1055,7 @@ def edit_task(project_id, task_id):
 
         task['comments'] = comments
 
-        # Проверка возможности комментирования
+        # проверка возможности комментирования
         task['can_comment'] = (
             is_master or
             is_creator or
@@ -1092,18 +1093,18 @@ def myprofile():
     conn = get_db_connection()
     cursor = conn.cursor(dictionary=True)
 
-    # Получаем текущие данные
+    # получаем текущие данные
     cursor.execute("SELECT * FROM users WHERE id = %s", (user_id,))
     user = cursor.fetchone()
 
     if request.method == 'POST':
-        # Проверка: это смена пароля?
+        # проверка: это смена пароля?
         if request.form.get('change_password') == '1':
             current_password = request.form.get('current_password')
             new_password = request.form.get('new_password')
             confirm_password = request.form.get('confirm_password')
 
-            #  Проверка старого пароля по полю password_hash
+            #  проверка старого пароля по полю password_hash
             if not check_password_hash(user['password_hash'], current_password):
                 flash('Старый пароль неверный', 'danger')
             elif new_password != confirm_password:
@@ -1114,7 +1115,7 @@ def myprofile():
                 conn.commit()
                 flash('Пароль успешно обновлён', 'success')
 
-        # Обработка фото и обновление данных
+        # обработка фото и обновление данных
         if 'avatar' in request.files:
             file = request.files['avatar']
             if file and file.filename:
@@ -1138,7 +1139,7 @@ def myprofile():
         ))
         conn.commit()
 
-    # Перезагрузка данных после изменений
+    # перезагрузка данных после изменений
     cursor.execute("SELECT * FROM users WHERE id = %s", (user_id,))
     user = cursor.fetchone()
 
@@ -1198,13 +1199,13 @@ def leave_project(project_id):
     conn = get_db_connection()
     cursor = conn.cursor()
 
-    # Удаляем пользователя из проекта
+    # удаляем пользователя из проекта
     cursor.execute("""
         DELETE FROM userprojectroles
         WHERE project_id = %s AND user_id = %s
     """, (project_id, user_id))
 
-    # Добавляем запись в auditlog (если нужно)
+    # добавляем запись в auditlog (если нужно)
     cursor.execute("""
         INSERT INTO auditlog (event_type_id, initiator_id, object_type, affected_object_id, event_time, new_data)
         VALUES ((SELECT id FROM eventtypes WHERE name = 'user_removed'), %s, 'user', %s, NOW(), %s)
@@ -1230,7 +1231,7 @@ def remove_user_from_project(project_id, user_id):
     initiator_id = int(session['user_id'])
     cursor.execute("SET @current_user_id = %s", (initiator_id,))
     try:
-        # Проверим роль текущего пользователя в проекте
+        # проверим роль текущего пользователя в проекте
         cursor.execute("""
             SELECT r.name FROM userprojectroles upr
             JOIN roles r ON upr.role_id = r.id
@@ -1242,12 +1243,12 @@ def remove_user_from_project(project_id, user_id):
             flash("У вас нет прав для удаления участников.")
             return redirect(url_for('view_project', project_id=project_id))
 
-        # Защита: нельзя удалять самого себя
+        # защита: нельзя удалять самого себя
         if current_user_id == user_id:
             flash("Вы не можете удалить самого себя.")
             return redirect(url_for('view_project', project_id=project_id))
 
-        # Удаляем пользователя из проекта
+        # удаляем пользователя из проекта
         cursor.execute("""
             DELETE FROM userprojectroles
             WHERE user_id = %s AND project_id = %s
@@ -1281,7 +1282,7 @@ def Signup():
     form_data = {}
     
     if request.method == 'POST':
-        # Сохраняем все введённые данные
+        # сохраняем все введённые данные
         form_data = {
             'login': request.form['login'],
             'full_name': request.form['full_name'],
@@ -1292,7 +1293,7 @@ def Signup():
         password = request.form['password']
         password_repeat = request.form['password_repeat']
 
-        # Проверки
+        # проверки
         if password != password_repeat:
             error = "Пароли не совпадают!"
         elif len(password) < 6:
@@ -1302,7 +1303,7 @@ def Signup():
                 conn = get_db_connection()
                 cursor = conn.cursor(dictionary=True)
                 
-                # Проверка существующего пользователя
+                # проверка существующего пользователя
                 cursor.execute("""
                     SELECT * FROM users 
                     WHERE login = %s OR email = %s OR phone = %s
@@ -1311,10 +1312,10 @@ def Signup():
                 if cursor.fetchone():
                     error = "Пользователь с такими данными уже существует"
                 else:
-                    # Хэширование пароля
+                    # хэширование пароля
                     hashed_password = generate_password_hash(password)
                     
-                    # Полная регистрация со всеми полями
+                    # полная регистрация со всеми полями
                     cursor.execute("""
                         INSERT INTO users (
                             login, 
